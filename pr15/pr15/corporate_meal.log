@@ -1,0 +1,6 @@
+[Fri Jun  5 18:13:35 2026] Data validation passed: subsidy=500.000000, employees=100
+[Fri Jun  5 18:13:35 2026] Program created successfully. Budget=50000.000000
+[Fri Jun  5 18:13:35 2026] Error: [SUBSIDY_OUT_OF_RANGE] —умма субсидии 1500.000000 выходит за допустимый диапазон [0, 1000] (врем€: Fri Jun  5 18:13:35 2026)
+[Fri Jun  5 18:13:35 2026] Error: [EMPLOYEE_COUNT_OUT_OF_RANGE]  оличество сотрудников 15000 выходит за допустимый диапазон [1, 10000] (врем€: Fri Jun  5 18:13:35 2026)
+[Fri Jun  5 18:13:35 2026] Error: [SUBSIDY_OUT_OF_RANGE] —умма субсидии -50.000000 выходит за допустимый диапазон [0, 1000] (врем€: Fri Jun  5 18:13:35 2026)
+[Fri Jun  5 18:13:35 2026] Error: [EMPLOYEE_COUNT_OUT_OF_RANGE]  оличество сотрудников 0 выходит за допустимый диапазон [1, 10000] (врем€: Fri Jun  5 18:13:35 2026)
